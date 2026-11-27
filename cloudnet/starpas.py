@@ -7,7 +7,7 @@ def get_chunks(sizes):
     match tuple(sizes.keys()):
         case ("time",):
             chunks = {
-                "time": 2**18,
+                "time": 2**20,
             }
         case (single_dim,):
             chunks = {
