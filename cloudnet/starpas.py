@@ -68,6 +68,7 @@ def _main():
         ds.load()
         .pipe(drop_outliers)
         .assign({v: pack_values(da) for v, da in ds.items()})
+        .drop_vars(["lat", "lon"])
         .assign_attrs(
             references=",".join(
                 (
